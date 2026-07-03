@@ -13,7 +13,7 @@ fn main() {
     });
     
     println!("Searching for `{}`", config.query);
-    println!("In file `{}`", config.file_path); 
+    println!("In file `{}`", config.file_path);
 
     if let Err(e) = run(config) {
         eprintln!("Application error: {e}");
